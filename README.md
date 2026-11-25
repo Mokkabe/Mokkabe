@@ -39,7 +39,7 @@ Das Projekt dient als Übungsplattform, um HTML, CSS und JavaScript praxisnah zu
 
 | Kategorie | Tools & Technologien |
 |-----------|----------------------|
-| 💻 Sprachen | C#, Python, JavaScript, HTML, CSS |
+| 💻 Sprachen | C#, JavaScript, HTML, CSS |
 | ⚙️ Frameworks & Libraries | .NET, ASP.NET Core, React |
 | 🧰 Entwicklung & Tools | Git, GitHub, Visual Studio, VS Code, Linux Mint |
 | 🌐 Interessen | Full-Stack-Entwicklung, API-Design, Web Security |
