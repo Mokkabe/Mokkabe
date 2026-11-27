@@ -1,7 +1,7 @@
 # 👋 Hi, ich bin Mokkabe
 
 💻 Applikationsentwicklerin (ausgelernt)
-🎯 Schwerpunkt: Webentwicklung & Softwaredesign mit C#, Python und React
+🎯 Schwerpunkt: Webentwicklung & Softwaredesign mit C# und React
 
 ## 🚀 Über mich
 Ich habe meine Ausbildung zur Applikationsentwicklerin abgeschlossen und schreibe sauberen, strukturierten und wartbaren Code.
